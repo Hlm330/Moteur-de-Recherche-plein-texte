@@ -1,0 +1,41 @@
+# Fichiers système macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Configuration locale des IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers compilés et exécutables Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+/bin/
+/build/
+/dist/
+
+# Résultats des tests et analyses de performance
+*.out
+*.prof
+*.pprof
+coverage.html
+
+# Données générées par le moteur
+/donnees/documents/
+/donnees/index/
+/donnees/journaux/
+
+# Fichiers temporaires
+*.tmp
+*.log
+/tmp/
